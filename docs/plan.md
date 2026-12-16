@@ -61,7 +61,7 @@ donut charts. Each chart has a data table fallback. Hover details use
 ## Six thinking hats
 
 - **White (facts).** Core charts are one series, with `role="img"`,
-  `<title>`, `<desc>` and an opt-in hidden table. `autumn-web` 0.10 has
+  `<title>`, `<desc>` and an opt-in hidden table. `autumn-web` 0.12 has
   the widget seam, `widget_pack::element` and the conformance checks.
   The public tokens give six usable colors: `--primary`, `--info`,
   `--success`, `--warning`, `--danger`, `--text-muted`.
